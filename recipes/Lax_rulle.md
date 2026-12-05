@@ -26,6 +26,12 @@ efter önskemål. Använd inte för mycket citronsaft eftersom fyllningen
 då kan bli lös och göra smördegen blöt.
 • Smördegsprodukter
 3. Fyll smördegen Rulla ut smördegen på arbetsytan och behåll
+Bred ut färskostkrämen i ett tunt och jämnt lager. Lämna ungefär en centimeter fri längs ena långsidan
+så att rullen blir lättare att försluta. Fördela laxskivorna ovanpå färskosten. Om skivorna är mycket stora kan du dela dem så att laxen ligger
+jämnt över hela degen.
+E Beställ fisk
+4. Rulla ihop Rulla ihop smördegen från den ena långsidan till en tät rulle. Försök att rulla jämnt utan att pressa så hårt
+att fyllningen trycks ut.
 
 
 #Lax
