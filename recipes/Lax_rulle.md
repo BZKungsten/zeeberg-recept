@@ -15,6 +15,17 @@ Till cirka 20 rullar:
 Dill
 Sesam
 
+## Beskrivning
+Förbered ugnen Sätt ugnen på 200 grader över- och undervärme eller
+180 grader varmluft. Lägg bakplätspapper på en plåt.
+• Ugnsbakade rätter Låt smördegen ligga kvar i kylskåpet medan du förbereder fyllningen. Kall smördeg är lättare att
+arbeta med och blir frasigare när den gräddas.
+2. Blanda färskostkrämen Lägg färskosten i en skål. Tillsätt dill, gräslök,
+citronskal, citronsatt och svartpeppar. Rör ihop till en jämn och bredbar kräm. Smaka försiktigt och justera mängden citron eller peppar
+efter önskemål. Använd inte för mycket citronsaft eftersom fyllningen
+då kan bli lös och göra smördegen blöt.
+• Smördegsprodukter
+3. Fyll smördegen Rulla ut smördegen på arbetsytan och behåll
 
 
 #Lax
