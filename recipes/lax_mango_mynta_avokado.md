@@ -1,14 +1,18 @@
 ![Receptbild](1781691254318.jpg)
 
 ## Ingredienser
+Glaze
 - 2 msk Misopasta
 - 1 msk Rapsolja
 - 1 tsk Flingsalt
-- 2 klyfta Vitlök Vanlig
-- 600 g Färsk laxfilé
 - 2 msk Japansk soja
 - 1 st Lime
 - 1 msk Färsk ingefära
+- 2 klyfta Vitlök Vanlig
+
+- 600 g Färsk laxfilé
+
+Sallad
 - 1 msk Rapsolja
 - 1 msk Färsk ingefära
 - 1 krm Svartpeppar
